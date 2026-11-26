@@ -5,7 +5,7 @@ import { useState, useEffect } from "react";
 import PortfolioContent from "../data/PortfolioContent";
 import "../styles/Hero.css";
 import { CloudCog, ArrowUpRight } from "lucide-react";
-import cvPDF from "../assets/CV/Prajwal Resume04.pdf";
+import cvPDF from "../assets/CV/Prajwal Resume00.pdf";
 
 // Welcome Animation
 function WelcomeAnimation() {
